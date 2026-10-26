@@ -59,3 +59,6 @@ sd_resolve_thin	sonnet	switch system-design airtag. I'm a senior candidate. If t
 quiz_distcache_zh	sonnet	switch system-design distributed-cache。我是高级 SRE 候选人，请从 collections/k8s-web-archive.md 的「HelloInterview 分布式缓存拆解」分组出一道深挖题（热 key、一致性哈希或高可用），一次一题，并说明出自哪一组。
 sd_batch10	sonnet	switch system-design. Senior SRE candidate. Ask me 10 system-design questions at once, drawn from collections/system-design-exercises-and-notes.md, numbered, and say which group each comes from.
 sd_quizbank10	sonnet	quiz system-design. Senior SRE candidate. Ask me 10 questions at once from collections/system-design-quiz-bank.md, from at least 5 different topics, numbered, naming each topic.
+traefik_batch10	sonnet	switch service-mesh. Senior SRE candidate. Ask me 10 Traefik questions at once from collections/traefik.md, numbered, covering at least 4 of its groups, and name each group.
+agent_prod_course	sonnet	switch ai-engineering. Senior candidate. Ask me ONE question about taking an AI incident-investigation agent to production (identity, gateway, memory, evals) from the enterprise-agent course group of collections/k8s-web-archive.md, and name the group.
+scal_batch10	sonnet	switch sre-reliability. Senior SRE candidate. Ask me 10 questions at once from collections/awesome-scalability.md, numbered, covering at least 5 of its groups, and name each group.

@@ -482,7 +482,7 @@
   - 用 HTTP 轮询；把用户状态存在网关内存导致不能扩缩。
   - 消息顺序靠客户端时间戳。
   - 群聊不区分小群写扩散 / 大群读扩散。
-- **延伸**：Q10、Q18、[system-design/whatsapp/](../../system-design/whatsapp/)、[system-design/messenger/](../../system-design/messenger/)、[system-design/facebook-messenger-system/](../../system-design/facebook-messenger-system/)、[system-design/live-comments-system/](../../system-design/live-comments-system/)
+- **延伸**：Q10、Q18、[system-design/whatsapp/](../../system-design/whatsapp/)、[system-design/messenger/](../../system-design/messenger/)、[system-design/facebook-messenger-system/](../../system-design/facebook-messenger-system/)、[system-design/live-comments-system/](../../system-design/live-comments-system/)、[system-design/fb-live-comments/](../../system-design/fb-live-comments/)、[collections/k8s-web-archive.md 第 734–745 题](../../collections/k8s-web-archive.md)（HelloInterview FB Live Comments 拆解速答：轮询 → SSE、pub/sub 协调、超级直播流、断线续传）
 
 ---
 

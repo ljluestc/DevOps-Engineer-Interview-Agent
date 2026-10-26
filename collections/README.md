@@ -14,24 +14,28 @@
 | `mongodb-zero-to-hero.md` | [iam-veeramalla/MongoDB-Zero-to-Hero](https://github.com/iam-veeramalla/MongoDB-Zero-to-Hero)（Apache-2.0 教程，题目由本项目提炼） | 68 题 | 6 章：关系型 vs 文档型 / BSON / Schema Validation → 库·集合·文档·索引 → Atlas & Compass → CRUD → DevOps Log Explorer 实战 → Atlas Vector Search（AI 应用）；每题附要点，🟢🟡🔴 标难度，☆ 高频 |
 | `k8s-local-library.md` | 用户本机 Kubernetes 资料库（15 份 PDF：Saiyam Pathak《CKS Book》、NCC Group《Kubernetes 1.24 Security Audit》、The New Stack《Kubernetes Deployment & Security Patterns》、Conf42 Istio Ambient Mesh、IstioCon 腾讯音乐 Istio + Aeraki、阿里巴巴 k8s 超大规模实践、全速云 Linstor/DRBD 课件、四份社区笔记与排障手册、Aman Pathak 30DaysOfKubernetes 合订、两份 kubectl 速查表；题目由本项目提炼） | 159 题 | 10 组：CKS 实操 → 1.24 官方安全审计 → 部署与安全模式（2018）→ Ambient Mesh → Aeraki 落地 → 阿里超大规模 → DRBD/LINSTOR/Piraeus → 学习笔记与排障 → End to End 笔记 → kubectl 速查；每题附要点，🟢🟡🔴 标难度，☆ 高频 |
 | `classic-papers.md` | 用户本机 `~/ebooks/`（frankyyyt/ebooks 克隆）中的 19 篇公开论文与白皮书：Paxos Made Simple、Raft（扩展版）、Spinnaker、VM-FT、Lamport 时钟、拜占庭将军、Harvest & Yield、GFS、MapReduce、Codd 关系模型、客户端缓存一致性（VLDB 1990）、Reactor、AQS、Why Events Are a Bad Idea、事务策略、http2 explained、InfoQ REST eMag、HotSpot 内存管理白皮书、accept() 惊群；题目由本项目提炼 | 111 题 | 4 组：共识与复制 → 容错 / 时钟 / 可用性取舍 → 大规模存储与计算 → 系统并发 / 协议 / 运行时；每题附要点，☆ 高频；文末附约 70 本教材的书架索引（不出题） |
-| `k8s-web-archive.md` | 用户本机的网页存档与仓库文档（`~/Downloads/slurps/`、`~/dev/k8s/slurps/`、Go module cache、`~/dev/KubeHound`、用户自有实验集群与文章、按 URL 指定的 HummerRisk / kubernetes-security-checklist / rbac-police / awesome-cloud-native-security / awesome-mcp-servers / RAG-crash-course、六本 The New Stack 电子书、两套系统设计自测、HelloInterview 分布式缓存拆解；题目由本项目提炼） | 697 题 | 78 组：手册全 20 章 → Gateway API / 推理网关 / kgateway → Istio 安装与 API 字段 → Envoy·xDS 与网格工程博客 → GitOps / CNI / 运行时 / etcd → KubeHound 攻击路径 / rbac-police / 威胁矩阵与 CVE 家族 / HummerRisk / 安全清单 → GPU 多租户与 AI Infra → LLM 推理引擎与 LLMOps 工具 → MCP 协议与 Agent 工程 → RAG 实战（含代码）→ 架构 / ES / Spring Boot 生产化 / 事故复盘 → 中文社区 → 用户实验集群运维 → The New Stack ×6 → 系统设计拆解与速答；每题附要点，🟢🟡🔴 标难度，☆ 高频 |
+| `k8s-web-archive.md` | 用户本机的网页存档与仓库文档（`~/Downloads/slurps/`、`~/dev/k8s/slurps/`、Go module cache、`~/dev/KubeHound`、用户自有实验集群与文章、按 URL 指定的 HummerRisk / kubernetes-security-checklist / rbac-police / awesome-cloud-native-security / awesome-mcp-servers / RAG-crash-course、六本 The New Stack 电子书、两套系统设计自测、HelloInterview 分布式缓存与 FB Live Comments 拆解、用户自有 Spring Boot 系统设计文档、iam-veeramalla 企业级 Agent 课程大纲、气隙 devcontainer / AI Agent Book / DevOps AI 工具与 K8s 维护排障；题目由本项目提炼） | 765 题 | 84 组：手册全 20 章 → Gateway API / 推理网关 / kgateway → Istio 安装与 API 字段 → Envoy·xDS 与网格工程博客 → GitOps / CNI / 运行时 / etcd → KubeHound 攻击路径 / rbac-police / 威胁矩阵与 CVE 家族 / HummerRisk / 安全清单 → GPU 多租户与 AI Infra → LLM 推理引擎与 LLMOps 工具 → MCP 协议与 Agent 工程 → RAG 实战（含代码）→ 架构 / ES / Spring Boot 生产化 / 事故复盘 → 中文社区 → 用户实验集群运维 → The New Stack ×6 → 系统设计拆解与速答；每题附要点，🟢🟡🔴 标难度，☆ 高频 |
 | `veeramalla-devops-interview-guide.md` | [iam-veeramalla/DevOps-Interview-Guide](https://github.com/iam-veeramalla/DevOps-Interview-Guide)（2025–2026 年社区投稿的真实面试经历，151 份写实、86 家公司 + Others；仓库未声明许可证，仅收录题目文本） | 3024 题 | 按公司 / 岗位 / 年限分组（Amazon、JPMorgan、IBM、Infosys、TCS、Deloitte、EPAM、Capgemini、Oracle、SAP、Sony …），Kubernetes / Docker / Terraform / 云 / CI-CD / Linux / 脚本 / SRE 基础；文末附主题 → 模块映射 |
 | `awesome-claude-code.md` | [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)（榜单本体 CC BY-NC-ND 4.0，**未收录其点评文字**；题目与要点由本项目原创撰写） | 392 题 | 22 组：生态选型与准入尽调 → Start Here 官方心智模型 → From Anthropic 一手资料 → 扩展机制选型（CLAUDE.md / Rules / Skills / Subagents / Hooks / Plugins）→ Slash Commands → Hooks → Agent Skills → 记忆与上下文持久化 → 多 Agent 编排 → Ralph Wiggum 循环 → 会话可观测与事件流 → 用量成本与配额 → Status Lines → 安全 / 沙箱 / 供应链 → Provider 与运行时集成 → 替代客户端与远程控制 → 配置 lint 与规则治理 → IaC / K8s / OTel 专项技能 → 测试与审查质量门 → 文档知识与学习 → 设计写作创意 → 开放判断题；每题附要点，🟢🟡🔴 标难度，☆ 高频，文末附分组 → 模块映射与难度分层选题表 |
 | `aws-managed-services-only.md` | 用户自有仓库 `~/dev/aws-demo`（58 篇 `docs/*-on-aws.md`、`docs/system-design/` 下 11 篇经典系统设计的 AWS-only 渲染页、`search-platform` 的 20 篇 Tip 文档，2026-09-25/26「AWS-only 改造」后的状态；题目与要点由本项目提炼撰写） | 195 题 | 13 组：「只用托管服务」这条约束 → 26 服务目标架构与 chosen/rejected 选型表 → IRSA 与 Secrets Manager（vs External Secrets / CSI）→ CloudWatch vs AMP+Managed Grafana vs 自建 → AWS Backup 与「没有服务备份 K8s 对象」的缺口（git 漂移检查 vs Velero）→ GPU on EKS 托管边界（加速 AMI / DCGM / gang scheduling / HyperPod）→ VPC Lattice vs 网格 → CodePipeline 与 EKS 托管 Argo CD（push vs pull）→ MSK/Kinesis、ElastiCache/MemoryDB 与 AI 存储 → MCP/Agent 在 AWS 上的缺口 → 未验证架构的写法（Verified, and not）→ **11 个经典系统设计题的 AWS-only 渲染**（短链 / IM / 票务 / 定时任务 / 通知 / 爬虫 / 信息流 / 直播 / 文件存储 / 分布式缓存 / Web 分析，65 题）；每题附要点，🟢🟡🔴 标难度，☆ 高频 |
 | `system-design-exercises-and-notes.md` | 用户按 URL 指定的三个仓库的系统设计部分：[bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) System Design 章节（CC BY-NC-ND 3.0，**只引主题与链接，题目原创**）、[ljluestc/ai_interview_note](https://github.com/ljluestc/ai_interview_note)（推荐 / 搜索 / 对话 / RAG，要点转述）、[ljluestc/meta-pe-interview-guide](https://github.com/ljluestc/meta-pe-interview-guide)（用户自有，监控系统设计代码）；题目与要点由本项目撰写 | 63 题 | 9 组：系统设计基础（单点 / CDN / 分层 / 服务拆分）→ 可扩展性与韧性 → 缓存与迁移 → 设计题（视频 / 图片 / 短链 / Pastebin / 爬虫）→ 推荐系统设计 → 搜索系统设计 → 对话系统与 RAG → Meta PE 监控系统设计（从教学代码到 Prometheus / Gorilla / Alertmanager）→ Meta PE 全量主机「设计 + 排障」；每题附要点，🟢🟡🔴 标难度，☆ 高频 |
 | `system-design-quiz-bank.md` | 用户自有仓库 [ljluestc/system-design](https://github.com/ljluestc/system-design)（即 `system-design/` 子模块）各主题的 `06-quiz.md` 与 `20-interview-drills.md`；由 `scripts/build_system_design_quiz_bank.py` 自动生成，剔除约 3,900 道跨主题重复的模板题，变体目录经 resolver 折叠 | 458 题 | 7 组（按 catalog 分类）：基础与方法论 → 基础组件 → 产品端到端 → 运维与基础设施 → AI/ML → 操作系统 → 综合题库，共 70 个主题；🟡 主题 quiz（要点取自答案首段）、🔴 drill、🟢 速答 |
+| `traefik.md` | 用户按 URL 指定的 [ljluestc/traefik](https://github.com/ljluestc/traefik)（traefik/traefik 同步 fork，v3.7 线）的 `docs/content/` 与 CHANGELOG、`pkg/` 热加载流水线；MIT 许可，题目与要点由本项目撰写 | 71 题 | 11 组：路由规则与优先级 → 中间件（韧性 / 限流 / 鉴权 / 改写）→ 负载均衡与服务 → TCP·UDP 与 TLS 路由 → 静态 / 动态配置模型 → Provider 与服务发现（Ingress / CRD / Gateway API / Docker / KV）→ TLS 与 ACME 证书自动化 → 可观测与安全加固 → v2→v3 升级与从 ingress-nginx 迁入 → 热加载、优雅停机与高可用 → 插件与网关选型；每题附要点，🟢🟡🔴 标难度，☆ 高频 |
+| `awesome-scalability.md` | 用户按 URL 指定的 [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability)（MIT，约 920 个工程博客链接）；**不罗列链接**，每题针对一个主题，要点由本项目撰写，末尾附 README 原样收录的公司案例文章作延伸阅读（169 个 URL 已逐条核对） | 71 题 | 10 组：原则（可用性计算 / 一致性 / 扩展性定律）→ 服务拆分与调度 → 缓存、锁与消息 → 存储与数据库扩展 → 可观测与 CI/CD 规模化 → 可用性（故障转移 / 限流 / 弹性）→ 稳定性（超时 / 熔断 / 过载）→ 性能调优 → 数据与 ML 平台 → 架构与工程组织；每题附要点，🟢🟡🔴 标难度，☆ 高频 |
 
-> **合计**：collections 共收录 **7077 题**（1502 + 231 + 89 + 88 + 68 + 159 + 111 + 697 + 3024 + 392 + 195 + 63 + 458，去重前）。
+> **合计**：collections 共收录 **7287 题**（1502 + 231 + 89 + 88 + 68 + 159 + 111 + 765 + 3024 + 392 + 195 + 63 + 458 + 71 + 71，去重前）。
 
 ## 版权与使用口径（重要）
 
 - 本目录**仅收录题目列表**（公开网页上可直接阅读的问题文本），**不收录**原作者的参考答案、个人心得与付费内容。
 - 每题保留原文措辞与 ☆ 高频标记；分组沿用原文。
 - 如需商用或对题目做二次加工分发，请自行评估原作者版权声明；本项目以「学习与参考」为目的收录，并明确标注出处。
-- 收录日期：2026-08-05（崔亮系列）、2026-08-19（1502 题合集）、2026-09-20（MongoDB Zero-to-Hero、K8s 本地资料库、经典论文、K8s 网页存档与本地仓库、Veeramalla DevOps 真题）、2026-09-21（Awesome Claude Code 生态）、2026-09-26（AWS 托管服务改造）、2026-10-03（K8s 网页存档补 HelloInterview 分布式缓存组）、2026-10-06（系统设计练习与笔记、系统设计题库）。
+- 收录日期：2026-08-05（崔亮系列）、2026-08-19（1502 题合集）、2026-09-20（MongoDB Zero-to-Hero、K8s 本地资料库、经典论文、K8s 网页存档与本地仓库、Veeramalla DevOps 真题）、2026-09-21（Awesome Claude Code 生态）、2026-09-26（AWS 托管服务改造）、2026-10-03（K8s 网页存档补 HelloInterview 分布式缓存组）、2026-10-06（系统设计练习与笔记、系统设计题库、Traefik、企业级 Agent 课程大纲、7 份新网页存档）、2026-10-07（Awesome Scalability）、2026-10-11（K8s 网页存档补 HelloInterview FB Live Comments 组与 Spring Boot 系统设计组）。
 - `mongodb-zero-to-hero.md` 是例外：原仓库是 Apache-2.0 教程而非题库，题目与要点由本项目从教程改写提炼，可自由使用，保留出处即可。
 - `k8s-local-library.md` 同为提炼件：来源是本机 15 份 PDF（商业电子书 / 公开审计报告 / 演讲 PPT / 社区笔记），题目与要点由本项目改写，不含逐字摘录；两份商业资料（CKS Book、全速云课件）只提炼主题与开源部分。文件头有逐份的版权口径表。
 - `classic-papers.md` 同为提炼件：来源全部是公开论文 / 白皮书（版权归作者与出版方），题目与要点由本项目改写；书架索引里的教材**不出题**。
+- `awesome-scalability.md` 同为提炼件：awesome-scalability 为 MIT 许可的链接清单，只引用条目标题与链接，题目与要点由本项目撰写；仅标注「（已核对原文）」的 5 题引用了具体文章内容（GitHub / Stripe / Shopify / Indeed / Netflix），其余不对链接文章内容作断言。
+- `traefik.md` 同为提炼件：Traefik 为 MIT 许可，要点可引用文档短语，题目由本项目撰写；字段名、默认值与版本号以 v3.7 线 docs 为准，docs 与 CHANGELOG 版本不一致处已在文件头注明。
 - `system-design-quiz-bank.md` 为**脚本生成件**（`scripts/build_system_design_quiz_bank.py`，勿手改）：来源是用户自有的 system-design 子模块，答案要点直接取自原答案首段；子模块更新后重新运行脚本。
 - `system-design-exercises-and-notes.md` 同为提炼件：devops-exercises 为 CC BY-NC-ND 3.0（禁止演绎），**不收录其任何题目原文或答案**，只引用章节主题与链接，题目与要点为本项目原创；ai_interview_note（wdndev 原作，无许可证）只做要点转述；meta-pe-interview-guide 为用户自有，可引用其代码中的类名 / 函数名。
 - `veeramalla-devops-interview-guide.md` 与崔亮系列同一口径：**只收录题目文本**（原文英文措辞），按原仓库的公司 / 岗位分组，不收录投稿者答案；仓库未声明许可证，作学习参考并标注出处。
@@ -133,7 +137,7 @@
 | 七、Gateway API：资源模型与角色 | 9 | `service-mesh` Q18（Gateway API vs Ingress、角色）/ Q10（Istio Gateway 等资源）；`kubernetes` Q10（Ingress 与 Service） | 本组是 Q18 的深挖：Listener distinct、hostname 交集、attach 握手、状态排障、GEP-1762 / 1713，均不与 Q18 的总览重复 |
 | 八、Gateway API：路由、策略与 TLS | 12 | `service-mesh` Q18 / Q20；`network` 模块 TLS / HTTP 相关题 | 建议新增标准化模块题：HTTPRoute 匹配优先级与 filter 支持级别（🟡）、BackendTLSPolicy + 前端客户端证书校验（🔴）、Policy Attachment 模式（🔴） |
 | 九、Gateway API：版本演进、一致性测试与迁移 | 9 | `service-mesh` Q19（Ingress → Gateway API 迁移步骤）/ Q20（Nginx Ingress / Istio Gateway / Envoy Gateway 选型）/ Q25（异构系统迁入网格） | Q19 只提到「用 ingress2gateway 转草稿」，本组补 provider / emitter、字段映射与冲突规则；Q20 的选型可引用本组的 Conformant 判定与 supportedFeatures 作为依据；GAMMA 题可作为 Q25 的追问 |
-| 十、AI 推理网关：Gateway API Inference Extension 与 EPP | 11 | `service-mesh` Q18 / Q19 / Q20（Gateway API 基础）；`gpu-ai` Q9 / Q11 / Q23 / Q26；kubernetes-study-guide Q8 / Q14 | 推理网关是 Gateway API 之上的新层，建议在 service-mesh 或 gpu-ai 增一道标准化模块题（InferencePool + EPP + Flow Control），本组作追问 |
+| 十、AI 推理网关：Gateway API Inference Extension 与 EPP | 11 | `service-mesh` Q18 / Q19 / Q20（Gateway API 基础）；`gpu-ai` Q9 / Q11 / Q23 / Q26；kubernetes-study-guide Q30 / Q97 | 推理网关是 Gateway API 之上的新层，建议在 service-mesh 或 gpu-ai 增一道标准化模块题（InferencePool + EPP + Flow Control），本组作追问 |
 | 十一、kgateway / agentgateway：AI 网关与 Agent 流量治理 | 7 | `service-mesh` Q18 / Q20（网关选型）；`ai-engineering` Q13–Q26（MCP 网关、agent 安全边界）；`cloud-security`（JWT / API key 认证） | 与 ai-engineering 的「MCP gateway」判断题互补：这里给出具体 CRD 与合并规则 |
 | 十二、GPU 共享、拓扑感知与推理部署（HAMi / vLLM / 主动扩缩） | 8 | `gpu-ai` Q2 / Q3 / Q21 / Q22 / Q23 / Q26；`kubernetes` Q42 / Q46 / Q47（调度扩展、Topology Manager、DRA） | 第 1、2、4 题是 Q21 的机制级追问；第 5 题是 Q22 的排查追问；第 8 题是 Q26 的实现级追问 |
 | 十三、Istio 安装、升级与多集群拓扑 | 10 | `service-mesh` Q2 / Q5 / Q22 / Q23；`kubernetes` Q12 / Q26 | 安装机制、revision / tag 升级、CNI 与 iptables/nftables 内部、多集群与外部控制面的对象级步骤，是 Q5 / Q22 的深化追问 |
@@ -202,6 +206,12 @@
 | 七十六、MCP 协议与 SDK：tools / resources / prompts、sampling、传输与安全评审 | 7 | `ai-engineering` Q9（MCP 是什么）/ Q16（MCP 网关）/ Q22（提示注入与供应链） | 模块题优先；本组补协议面（MRTR、废弃项、缓存语义）与实现面（schema 推断、会话、工具过滤），第 3、7 题适合做 🔴 追问 |
 | 七十七、AI 辅助运维与 Agent 工程实践 | 7 | `ai-engineering` Q13 / Q15 / Q18 / Q26；`sre-reliability`（混沌工程题）；`cicd-iac`（GitOps 兜底） | 第 3 题可作混沌工程模块的 🔴 扩展；第 7 题带年份与赞助方限定，只做「怎么读厂商资料」的判断题 |
 | 七十八、HelloInterview 分布式缓存拆解：需求与规模、TTL / LRU、高可用、分片与一致性哈希、热 key、性能 | 12 | `system-design`（distributed-cache / lru-cache / key-value-store 主题，Q1–Q4 方法论）；`middleware`（Redis 淘汰、持久化、Cluster 与 Sentinel）；`sre-reliability`（容量规划、限流熔断与回源保护） | 先用第 686–687 题做需求与估算，再按六个深挖逐个追问；第 696 题是 SRE 视角的加分题，第 697 题可作收尾的分级判断 |
+| 七十九、企业级 Agent 从原型到生产：K8s 事故调查 Agent 的十步演进 | 15 | `ai-engineering` Q13（生产护栏）/ Q15（Agent 排障）/ Q16（网关）/ Q20（长期记忆）/ Q22（提示注入）/ Q23（成本）/ Q25（评测）；`cloud-security`（工作负载身份）；`observability`（追踪） | 课程正文未发布，只按大纲出题；第 708 题（日志里的提示注入）适合做 🔴 收尾 |
+| 八十、气隙 / 离线环境与推理服务兼容层 | 6 | `cicd-iac` Q25（气隙交付）/ Q7（CI/CD 供应链）/ Q24（镜像构建）；`cloud-security` Q14（SBOM、签名、验签）；`gpu-ai` Q11（推理服务架构） | Dev Container 的离线化是 Q25 的开发侧细节；兼容层一题可作为推理网关「协议转换」的追问 |
+| 八十一、Agent 与生成式 AI 的工程要点 | 7 | `ai-engineering` Q3 / Q21（上下文）、Q9（MCP 与工具）、Q13（护栏）、Q20（长期记忆）、Q24（RAG / 微调）、Q25（评测）、Q26（定位 agentic 工具） | 侧重「目录到生产」：KV Cache 与上下文组织、评测的统计显著性、四层改进顺序、团队学习路径 |
+| 八十二、DevOps AI 工具选型与 Kubernetes 维护排障 | 8 | `ai-engineering` Q13（护栏）/ Q15（Agent 排障）/ Q18（审查 Agent 产出）；`cicd-iac` Q15（Terraform plan / state）；`kubernetes` Q5（Pod 排查）/ Q7（节点 NotReady）/ Q8（Service 与 kube-proxy）/ Q32（升级与节点维护）/ Q40（etcd） | 前 3 题是选型与自主分级的判断题；后 5 题以老版 Cookbook 为题干，考「当年怎么做、今天怎么做」 |
+| 八十三、HelloInterview FB Live Comments 拆解：需求、轮询 → SSE、多服务器协调、超级直播流、断线续传 | 12 | `system-design`（fb-live-comments / live-comments-system 主题，Q1–Q4 方法论）；`middleware`（Redis pub/sub 与 sharded pub/sub）；`network`（长连接与内核参数调优、L7 代理缓冲与超时）；`sre-reliability`（SLO、降级、重连风暴与连接排空） | 先用第 734–735 题做需求与接口，再逐层追问到协调与超级直播流；第 742–743 题是 staff 级信号，第 745 题收尾 |
+| 八十四、Spring Boot 系统从零设计（用户自有 search-platform 文档） | 20 | `kubernetes` · `cicd-iac` · `middleware` · `sre-reliability` · `cloud-security` · `service-mesh` · `ai-engineering` Q13 | 先问 746–747 定位启动阶段，再按 753 → 755 → 757 追问连接池、outbox 与超时；762–765 为高级判断 |
 <!-- /k8s-web-archive-mapping -->
 
 <!-- veeramalla-devops-interview-guide-mapping -->
@@ -288,3 +298,38 @@
 | 六、操作系统与底层 | 16 | `system-design`（`system-design-questions.md` 方法论 Q1–Q4 + 对应结构化题）；主题目录见 `system-design-catalog.md` 的 `os-systems` 分类 | 3 个主题；🟡 quiz · 🔴 drill · 🟢 速答 |
 | 七、综合题库 | 16 | `system-design`（`system-design-questions.md` 方法论 Q1–Q4 + 对应结构化题）；主题目录见 `system-design-catalog.md` 的 `hubs` 分类 | 2 个主题；🟡 quiz · 🔴 drill · 🟢 速答 |
 <!-- /system-design-quiz-bank-mapping -->
+
+<!-- traefik-mapping -->
+### Traefik → modules 映射
+
+| 本文件分组 | 题量 | 对应 modules 模块 | 备注 |
+|---|---|---|---|
+| 一、路由规则与优先级 | 8 | `kubernetes` Q10（Ingress 与 Service 区别、Nginx/Traefik/Envoy 选型）、study guide Q8（Ingress vs Gateway API）；`service-mesh` Q18 / Q19（Gateway API 与 Ingress、迁移） | 作为 Traefik 选型题的落地追问：规则语法、默认优先级、v2→v3 迁移与路径归一化 |
+| 二、中间件：韧性、限流、鉴权与请求改写 | 7 | `sre-reliability` Q3（限流/熔断/降级/隔离）、Q9（限流算法：令牌桶）；`service-mesh` Q12（Istio 超时、重试、熔断的坑）；`network` Q23（经过 LB 后拿真实客户端 IP） | Retry 幂等性、熔断表达式语义、XFF 取 IP 与分布式限流，可与 Istio outlier detection 对照提问 |
+| 三、负载均衡与服务 | 6 | `kubernetes` Q4（liveness/readiness 探针）、Q8（Service 类型与 kube-proxy）、Q10；`network` Q11（L4 与 L7 负载均衡）；`service-mesh` Q20（Nginx Ingress / Istio Gateway / Envoy Gateway 选型） | 健康检查与 readiness 的分工、sticky 与滚动发布、镜像 / failover 的缓冲代价、404/502/503 排障 |
+| 四、TCP·UDP 与 TLS 路由 | 5 | `network` Q6（TLS 握手与证书链）、Q11（L4 vs L7）、Q23（PROXY 协议）；`service-mesh` Q8（SPIFFE / 证书身份）、Q20 | passthrough vs termination、TLS options 冲突导致 mTLS 静默失效、TCP 先于 HTTP 匹配 |
+| 五、架构与配置模型 | 8 | `kubernetes` Q10；`service-mesh` Q20 | static / dynamic 拆分、节流、超时与优雅退出，是网关选型题的运维追问 |
+| 六、Provider 与服务发现 | 7 | `service-mesh` Q18 / Q19 / Q20；`kubernetes` Q10；`cloud-security` Q15 | Gateway API vs CRD vs Ingress、多租户隔离、ingress-nginx 迁移 |
+| 七、TLS 与证书自动化 | 6 | `cloud-security` Q7；`kubernetes` Q21；`service-mesh` Q18 | ACME 三种 challenge、多副本 HA（cert-manager）、TLS options 冲突与 mTLS 降级、全局 TLS store |
+| 八、可观测与安全加固 | 6 | `observability` Q4 / Q8 / Q18 / Q22；`cloud-security` Q6 / Q15 | Dashboard 暴露面、指标与告警、OTel 采样与脱敏、access log 状态码语义、entryPoint 请求解析层加固 |
+| 九、Traefik 升级与迁移：v2→v3、小版本破坏性变更、从 ingress-nginx 迁入 | 7 | `cicd-iac` Q3（蓝绿 / 金丝雀与回滚）；`kubernetes` Q30 / Q32（滚动更新、不停机升级）；`service-mesh` Q19（Ingress → Gateway API 迁移的步骤与风险） | v2→v3 的「先换二进制再迁规则」和 NGINX 迁移的双控制器并存是升级 / 迁移题的具体案例；Q6 的指标名变化可接 `sre-reliability` Q18 变更管理 |
+| 十、Traefik 运行时与高可用：热加载流水线、优雅停机、ACME 状态与运维端点 | 6 | `kubernetes` Q4（maxSurge / maxUnavailable）、Q10（Ingress 选型）；`sre-reliability` Q25（单点识别）、Q19（配置错误的预防与恢复） | 热加载流水线与 lifeCycle 参数用于追问「零停机」的实现细节；ACME 本地状态是「无状态组件里的隐藏单点」的典型例子 |
+| 十一、Traefik 扩展与选型：插件体系、插件风险、多租户护栏与网关选型 | 5 | `service-mesh` Q18 / Q20（Gateway API、Nginx Ingress / Istio Gateway / Envoy Gateway 选型）；`kubernetes` Q10；`cicd-iac` Q7（供应链安全）；`sre-reliability` Q9（令牌桶与漏桶） | 插件供应链题对应 CI/CD 供应链；Q18 用 Traefik 文档中的行为差异给选型题补充可核对的事实 |
+<!-- /traefik-mapping -->
+
+<!-- awesome-scalability-mapping -->
+### Awesome Scalability → modules 映射
+
+| 本文件分组 | 题量 | 对应 modules 模块 | 备注 |
+|---|---|---|---|
+| 一、原则：可用性计算、一致性与扩展性定律 | 7 | `system-design` Q2 / Q3 / Q6 / Q21 / Q28；`sre-reliability` Q5 / Q11 / Q13 / Q25；`middleware` Q8 | 可用性乘法与「多一个 9」、数据丢失概率、按功能选 CP/AP、隔离级别、无分布式事务、尾延迟、USL |
+| 二、服务拆分、调度与动态配置 | 5 | `system-design` Q21 / Q26 / Q29 / Q34；`cicd-iac` Q11 / Q17；`sre-reliability` Q11 / Q19 / Q27 | 领域化微服务、Saga 与支付对账、分布式 cron、Airflow 扩展、动态配置分发与灰度 |
+| 三、缓存、锁与消息 | 9 | `system-design` Q7 / Q9 / Q10；`middleware` Q1 / Q2 / Q3 / Q4 / Q7 / Q14；`sre-reliability` Q10 / Q12 / Q23 | 缓存预热、热 key、RAM→SSD、跨 Region 失效、Redis 持久化风险、效率锁 vs 正确性锁、延迟队列、重试 topic 与 DLQ、Kafka 容量 |
+| 四、存储与数据库扩展 | 8 | `system-design` Q6 / Q11 / Q13 / Q14 / Q28；`middleware` Q8 / Q9 / Q11 / Q12；`sre-reliability` Q22 | 复制延迟与写后读、在线分片、连接代理、大版本升级、Cassandra tombstone、HDFS vs 对象存储、CDC 索引管道、TSDB vs 实时 OLAP |
+| 五、可观测、安全与 CI/CD 的规模化 | 7 | `observability` Q2 / Q4 / Q7 / Q8 / Q9 / Q18 / Q19 / Q20；`system-design` Q24 / Q25 / Q27；`sre-reliability` Q18 / Q19；`cicd-iac` Q1 / Q7 / Q10 | 尾部采样、分位数聚合、多窗口燃烧率、管道完整性审计、自动修复护栏、IAM 最小权限收敛、合并队列与大仓库 CI |
+| 六、可用性：故障转移、负载均衡、限流与弹性伸缩 | 9 | `sre-reliability`（高可用、容灾演练、限流降载）；`system-design`（rate-limiter、load-balancer 主题与全局流量调度）；`kubernetes` Q6（HPA）作补充 | 第 1、6 题已核对原文（GitHub MySQL HA、Stripe 限流器） |
+| 七、稳定性：超时、熔断、隔离与过载保护 | 7 | `sre-reliability`（超时 / 重试 / 熔断 / 舱壁 / 过载）；`service-mesh` Q12（Istio 超时重试熔断）；`linux`（第 14 题内核 TCP 参数）；`middleware`（第 15 题 MySQL 复制） | 第 10 题已核对原文（Shopify Semian 参数与算例） |
+| 八、性能：延迟、剖析与系统调优 | 7 | `linux`（60 秒排查、cgroup CPU 限流、内存 / 分配器）；`observability`（持续剖析、火焰图）；`middleware`（第 23 题 Redis 过期）；`kubernetes` Q18（requests / limits） | 第 17、18 题已核对原文（Netflix 60 秒、Indeed CFS 限流） |
+| 九、数据与 ML 平台的扩展 | 6 | `gpu-ai` Q15 / Q19（MLOps、训练调度）；`system-design`（CDC、特征平台）；`ai-engineering`（第 29 题值班助手） | 主题级出题，未引用文章具体数字 |
+| 十、架构、面试方法与工程组织 | 6 | `behavior`（迁移推动、事故管理、组织协作）；`system-design`（API 网关、尾延迟、分布式锁）；`observability` Q16（OnCall 与 Incident） | 主题级出题，未引用文章具体数字 |
+<!-- /awesome-scalability-mapping -->

@@ -782,6 +782,8 @@
 
 ## 参考来源
 
+- Traefik 专题：[collections/traefik.md](../../collections/traefik.md)（71 题，从 v3.7 文档提炼：路由与中间件、Provider 与 Gateway API、ACME、可观测、v2→v3 与 ingress-nginx 迁移、高可用、插件），网关 / Ingress 题的配置级追问。
+
 本模块的事实性内容基于以下公开资料整理（均为技术博客 / 官方文档，观点与结论已结合面试场景重新组织）：
 
 | 主题 | 来源 |
