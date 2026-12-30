@@ -15,6 +15,7 @@
 | 故障/SRE | [sre-reliability/sre-questions.md](sre-reliability/sre-questions.md) | 25 | 排障/高可用/容量/复盘 |
 | 中间件 | [middleware/middleware-questions.md](middleware/middleware-questions.md) | 15 | Kafka/Redis/MySQL/ES |
 | GPU/AI | [gpu-ai/gpu-ai-questions.md](gpu-ai/gpu-ai-questions.md) | 20 | CUDA/调度/推理/监控 |
+| 大模型推理 on K8s | [gpu-ai/ml-inference-k8s-questions.md](gpu-ai/ml-inference-k8s-questions.md) | 12 | vLLM/KV cache/量化/伸缩/微调 |
 | 云/安全 | [cloud-security/cloud-security-questions.md](cloud-security/cloud-security-questions.md) | 10 | IAM/VPC/FinOps/合规 |
 | 行为/架构 | [behavior/behavior-questions.md](behavior/behavior-questions.md) | 7 | STAR/推动/选型 |
 
