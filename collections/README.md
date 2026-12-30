@@ -11,13 +11,14 @@
 | `cuiliang-ops-interview-2024.md` | [崔亮博客：高级运维工程师面试题汇总](https://www.cuiliangblog.cn/detail/article/89) | 231 题 | 2024 年 7–8 月面试 20+ 家公司 50+ 场，☆ 标记高频题 |
 | `cuiliang-mid-ops-interview-2020.md` | [崔亮博客：中级运维工程师面试题汇总](https://www.cuiliangblog.cn/detail/article/2) | 89 题 | 2020 年发布的中级运维面试题（含 MySQL/NoSQL/Docker/K8s/Prometheus/ELK/运维开发）|
 | `cuiliang-entry-ops-interview-2020.md` | [崔亮博客：linux运维工程师面试题总结](https://www.cuiliangblog.cn/detail/article/1) | 88 题 | 2020 年 11 月发布（IBM/新浪/完美世界等），与中级篇高度重合，仅 2–3 题独有，存档备查 |
+| `behavioral-question-sequence.md` | [Hello Interview：Meta 行为面试题](https://www.hellointerview.com/community/questions/company/Meta?type=BEHAVIORAL)（主题来源） | 66 题 | 英文行为面试题，按练习顺序排列；**已合并去重并改写，非原文**；☆ 标记高频主题；对应 `behavior` 模块 |
 
-> **合计**：collections 共收录 **1910 题**（1502 + 231 + 89 + 88，去重前）。
+> **合计**：collections 共收录 **1976 题**（1502 + 231 + 89 + 88 + 66，去重前）。
 
 ## 版权与使用口径（重要）
 
 - 本目录**仅收录题目列表**（公开网页上可直接阅读的问题文本），**不收录**原作者的参考答案、个人心得与付费内容。
-- 每题保留原文措辞与 ☆ 高频标记；分组沿用原文。
+- 每题保留原文措辞与 ☆ 高频标记；分组沿用原文。（`behavioral-question-sequence.md` 例外：题目为改写，分组为自编。）
 - 如需商用或对题目做二次加工分发，请自行评估原作者版权声明；本项目以「学习与参考」为目的收录，并明确标注出处。
 - 收录日期：2026-08-05（崔亮系列）、2026-08-19（1502 题合集）。
 
